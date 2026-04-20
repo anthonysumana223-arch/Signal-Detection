@@ -1,0 +1,221 @@
+[
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/infosys-hiring-50000",
+    "title": "infosys announces mass hiring of 50000 freshers for fy2026 campus drive",
+    "matched_keywords": [
+      "mass hiring",
+      "campus drive",
+      "campus recruitment",
+      "recruitment drive",
+      "aggressive hiring",
+      "hiring",
+      "recruitment",
+      "expansion",
+      "employees"
+    ],
+    "numeric_signals": [
+      50000
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: mass hiring, campus drive, campus recruitment; Numeric signals: 50000; Moderate keywords: hiring, recruitment, expansion; Keyword found in headline (score=100)",
+    "published": "2026-04-18T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/infosys-hyd-office",
+    "title": "infosys opens new office in hyderabad hiring 1000 engineers",
+    "matched_keywords": [
+      "recruitment drive",
+      "hiring",
+      "recruitment",
+      "new office",
+      "roles"
+    ],
+    "numeric_signals": [
+      1000
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: recruitment drive; Numeric signals: 1000; Moderate keywords: hiring, recruitment, new office; Keyword found in headline (score=100)",
+    "published": "2026-04-15T07:52:53.537965+00:00"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/tcs-hiring-plan",
+    "title": "tcs to hire 40000 employees in fy2026 amid it sector revival",
+    "matched_keywords": [
+      "large scale hiring",
+      "recruitment drive",
+      "hiring",
+      "recruitment",
+      "employees",
+      "new hires",
+      "roles"
+    ],
+    "numeric_signals": [
+      40000
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: large scale hiring, recruitment drive; Numeric signals: 40000; Moderate keywords: hiring, recruitment (score=100)",
+    "published": "2026-04-18T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Wipro",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/wipro-campus-2025",
+    "title": "wipro campus drive 2025: bulk hiring of 15000 freshers announced",
+    "matched_keywords": [
+      "bulk hiring",
+      "campus drive",
+      "campus recruitment",
+      "talent acquisition",
+      "recruitment drive",
+      "hiring",
+      "recruitment",
+      "talent"
+    ],
+    "numeric_signals": [
+      15000
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: bulk hiring, campus drive, campus recruitment; Numeric signals: 15000; Moderate keywords: hiring, recruitment; Keyword found in headline (score=100)",
+    "published": "2026-04-18T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Amazon India",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/amazon-india-hiring",
+    "title": "amazon india hiring surge: 10000 jobs across fulfilment centres",
+    "matched_keywords": [
+      "engineering hiring",
+      "hiring spree",
+      "hiring surge",
+      "hiring",
+      "scaling up",
+      "jobs",
+      "workforce",
+      "employees",
+      "roles"
+    ],
+    "numeric_signals": [
+      10000
+    ],
+    "signal_score": 100,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: engineering hiring, hiring spree, hiring surge; Numeric signals: 10000; Moderate keywords: hiring, scaling up; Keyword found in headline (score=100)",
+    "published": "2026-04-18T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Meesho",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/meesho-series-f",
+    "title": "meesho raises series f, plans to scale team to 3000 employees",
+    "matched_keywords": [
+      "hiring",
+      "scale up",
+      "job openings",
+      "workforce",
+      "employees"
+    ],
+    "numeric_signals": [
+      3000
+    ],
+    "signal_score": 84,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Numeric signals: 3000; Moderate keywords: hiring, scale up, job openings (score=84)",
+    "published": "2026-04-15T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Swiggy",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/swiggy-recruitment",
+    "title": "swiggy announces recruitment drive for 5000 delivery partners and tech staff",
+    "matched_keywords": [
+      "recruitment drive",
+      "hiring",
+      "recruitment",
+      "workforce",
+      "staff"
+    ],
+    "numeric_signals": [],
+    "signal_score": 77,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: recruitment drive; Moderate keywords: hiring, recruitment; Keyword found in headline (score=77)",
+    "published": "2026-04-18T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Zomato",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/zomato-tech-hiring",
+    "title": "zomato on hiring spree as it scales up technology team",
+    "matched_keywords": [
+      "hiring spree",
+      "hiring",
+      "open positions",
+      "roles"
+    ],
+    "numeric_signals": [],
+    "signal_score": 72,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Strong keywords: hiring spree; Moderate keywords: hiring, open positions; Keyword found in headline (score=72)",
+    "published": "2026-04-15T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Google India",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/google-india-expansion",
+    "title": "google india expanding bangalore campus hiring hundreds of engineers",
+    "matched_keywords": [
+      "hiring",
+      "expansion",
+      "new hires",
+      "roles"
+    ],
+    "numeric_signals": [],
+    "signal_score": 52,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Moderate keywords: hiring, expansion; Keyword found in headline (score=52)",
+    "published": "2026-04-15T07:52:53.537965+00:00"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/tcs-tier2-offices",
+    "title": "tcs expansion into tier 2 cities: new offices in pune and coimbatore",
+    "matched_keywords": [
+      "hiring",
+      "scaling up",
+      "expansion",
+      "workforce"
+    ],
+    "numeric_signals": [],
+    "signal_score": 51,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Moderate keywords: hiring, scaling up, expansion; Keyword found in headline (score=51)",
+    "published": "2026-04-10T07:52:53.537965+00:00"
+  },
+  {
+    "company": "Amazon India",
+    "signal_type": "mass_hiring",
+    "source_url": "https://example.com/amazon-chennai-fc",
+    "title": "amazon india opens new fulfilment centre in chennai",
+    "matched_keywords": [
+      "expansion",
+      "jobs"
+    ],
+    "numeric_signals": [
+      500
+    ],
+    "signal_score": 45,
+    "detected_at": "2026-04-20T07:52:53.544441+00:00",
+    "reason": "Numeric signals: 500; Moderate keywords: expansion (score=45)",
+    "published": "2026-04-15T07:52:53.537965+00:00"
+  }
+]

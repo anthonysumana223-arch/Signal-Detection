@@ -1,0 +1,12 @@
+# Signal Detection System — Python dependencies
+# All packages are part of the Python standard library EXCEPT:
+#   - requests (optional, only used if you extend the fetcher)
+# The project intentionally uses only stdlib (urllib, xml, sqlite3, json, re, dataclasses)
+# so there are ZERO required pip installs.
+#
+# Optional — install only if you want to add the FastAPI wrapper:
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+#
+# Optional — for richer CLI output:
+# rich>=13.0.0

@@ -1,0 +1,1 @@
+from .rss_fetcher import fetch_articles_for_company

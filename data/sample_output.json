@@ -1,0 +1,47 @@
+[
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/articles/...",
+    "title": "infosys to hire 50000 freshers in fy2025 campus drive",
+    "matched_keywords": [
+      "campus drive",
+      "hiring",
+      "freshers"
+    ],
+    "numeric_signals": [50000],
+    "signal_score": 93,
+    "detected_at": "2025-04-15T06:30:00+00:00",
+    "reason": "Strong keywords: campus drive; Numeric signals: 50000; Keyword found in headline (score=93)"
+  },
+  {
+    "company": "TCS",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/articles/...",
+    "title": "tcs announces aggressive hiring plan for 2025 expansion",
+    "matched_keywords": [
+      "aggressive hiring",
+      "expansion",
+      "hiring"
+    ],
+    "numeric_signals": [],
+    "signal_score": 57,
+    "detected_at": "2025-04-15T06:31:00+00:00",
+    "reason": "Strong keywords: aggressive hiring; Moderate keywords: expansion, hiring; Keyword found in headline (score=57)"
+  },
+  {
+    "company": "Amazon India",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/articles/...",
+    "title": "amazon india opening new office in hyderabad hiring 1000 engineers",
+    "matched_keywords": [
+      "hiring",
+      "new office",
+      "engineering hiring"
+    ],
+    "numeric_signals": [1000],
+    "signal_score": 82,
+    "detected_at": "2025-04-15T06:32:00+00:00",
+    "reason": "Strong keywords: engineering hiring; Numeric signals: 1000; Large number bonus applied; Keyword found in headline (score=82)"
+  }
+]
